@@ -1,0 +1,49 @@
+# Entornos virtuales de Python
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Bytecode y caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Archivos de configuración de editores e IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Archivos de sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# Archivos temporales, respaldos y logs
+*.log
+*.tmp
+*.temp
+*~
+*.bak
+*.swp
+*.swo
+
+# Builds y artefactos de documentación o empaquetado
+dist/
+build/
+*.egg-info/
+.eggs/
+
+# Archivos de trabajo interno y fuentes de documentación local
+WIKI_ROADMAP.md
+docs/
